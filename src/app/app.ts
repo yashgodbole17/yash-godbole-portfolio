@@ -1,12 +1,33 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('yash-godbole-portfolio');
+
+  // Personal information
+  name = 'Yash Godbole';
+
+  role = '.NET Backend Developer';
+
+  description =
+    'I build scalable backend applications and REST APIs using C#, ASP.NET Core, SQL Server and Azure.';
+
+  // Technologies to display in the hero section
+  technologies = [
+    'C#',
+    'ASP.NET Core',
+    'Web API',
+    'Entity Framework Core',
+    'SQL Server',
+    'Azure'
+  ];
+
+  // GitHub repository
+  githubUrl =
+    'https://github.com/yashgodbole17/yash-godbole-portfolio';
 }
