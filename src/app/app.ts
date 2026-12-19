@@ -24,10 +24,27 @@ export class App {
     'Web API',
     'Entity Framework Core',
     'SQL Server',
-    'Azure'
+    'Azure',
+    'Angular',
+    'TypeScript',
+    'HTML',
+    'SCSS'
   ];
 
   // GitHub repository
   githubUrl =
     'https://github.com/yashgodbole17/yash-godbole-portfolio';
+
+  // About section information
+  aboutDescription =
+    'I am a .NET Backend Developer with hands-on experience in building REST APIs and backend applications. I also develop frontend applications using Angular and TypeScript. I enjoy building end-to-end solutions while continuously improving my skills across backend and frontend technologies.';
+
+  aboutFocus = [
+    'Backend Development',
+    'REST API Development',
+    'Frontend Development',
+    'Angular Development',
+    'Database Design',
+    'Cloud Integration'
+  ];
 }
