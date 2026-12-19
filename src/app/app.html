@@ -196,4 +196,37 @@
   </section>
 
 
+  <!-- SKILLS SECTION -->
+  <section class="skills-section" id="skills">
+
+    <div class="section-heading">
+      <span class="section-label">WHAT I WORK WITH</span>
+      <h2>Technical <span>Skills.</span></h2>
+      <p>Technologies and tools I use to build applications.</p>
+    </div>
+
+    <div class="skills-list">
+
+      @for (skill of skills; track skill.category) {
+
+      <div class="skill-row">
+
+        <h3>{{ skill.category }}</h3>
+
+        <div class="skill-technologies">
+          @for (tech of skill.technologies; track tech) {
+          <span>{{ tech }}</span>
+          }
+        </div>
+
+      </div>
+
+      }
+
+    </div>
+
+  </section>
+
+
+
 </div>

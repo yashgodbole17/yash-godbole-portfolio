@@ -47,4 +47,46 @@ export class App {
     'Database Design',
     'Cloud Integration'
   ];
+
+  // Technical skills grouped by category
+  skills = [
+    {
+      category: 'BACKEND DEVELOPMENT',
+      technologies: [
+        'C#',
+        'ASP.NET Core',
+        'Web API',
+        'Entity Framework Core',
+        'LINQ'
+      ]
+    },
+    {
+      category: 'FRONTEND DEVELOPMENT',
+      technologies: [
+        'Angular',
+        'TypeScript',
+        'HTML',
+        'SCSS'
+      ]
+    },
+    {
+      category: 'DATABASE',
+      technologies: [
+        'SQL Server',
+        'Azure SQL'
+      ]
+    },
+    {
+      category: 'CLOUD & TOOLS',
+      technologies: [
+        'Microsoft Azure',
+        'Service Bus',
+        'Event Grid',
+        'Git',
+        'GitHub',
+        'Postman',
+        'Swagger'
+      ]
+    }
+  ];
 }
