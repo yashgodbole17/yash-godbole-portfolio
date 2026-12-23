@@ -89,4 +89,47 @@ export class App {
       ]
     }
   ];
+
+  experiences = [
+    {
+      company: 'SFON Technologies LLP',
+      role: 'Dot Net Developer',
+      duration: 'May 2026 – Present',
+      location: 'Hyderabad, India',
+      description: [
+        'Developing backend applications using C# and ASP.NET Core.',
+        'Building REST APIs and working with Entity Framework Core and SQL Server.',
+        'Working with Azure, Docker and CI/CD workflows.'
+      ],
+      technologies: [
+        'C#',
+        'ASP.NET Core',
+        'Web API',
+        'Entity Framework Core',
+        'SQL Server',
+        'Azure',
+        'Docker'
+      ]
+    },
+    {
+      company: 'Entujn Tech Pvt. Ltd.',
+      role: 'Dot Net Developer',
+      duration: 'Apr 2025 – Jan 2026',
+      location: 'Nagpur, India',
+      description: [
+        'Developed and integrated REST APIs for the IoTFier MedGPS Admin Portal.',
+        'Worked with Azure AD authentication and role-based access control.',
+        'Integrated Azure Service Bus and Event Grid for license-key activation workflows.'
+      ],
+      technologies: [
+        'C#',
+        'ASP.NET Core',
+        'REST API',
+        'Azure AD',
+        'Service Bus',
+        'Event Grid',
+        'SQL Server'
+      ]
+    }
+  ];
 }

@@ -158,29 +158,39 @@
 
         <div class="info-row">
           <span>Primary Language</span>
-          <strong>C#</strong>
+          <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer">
+            C#
+          </a>
+
         </div>
 
         <div class="info-row">
           <span>Backend</span>
-          <strong>ASP.NET Core</strong>
+          <a href="https://learn.microsoft.com/en-us/aspnet/core/" target="_blank" rel="noopener noreferrer">
+            ASP.NET Core
+          </a>
         </div>
 
         <div class="info-row">
           <span>Frontend</span>
-          <strong>Angular</strong>
+          <a href="https://angular.dev/" target="_blank" rel="noopener noreferrer">
+            Angular
+          </a>
         </div>
 
 
 
         <div class="info-row">
           <span>Database</span>
-          <strong>SQL Server</strong>
+          <a href="https://learn.microsoft.com/en-us/sql/" target="_blank" rel="noopener noreferrer">
+            SQL Server
+          </a>
         </div>
-
         <div class="info-row">
           <span>Cloud</span>
-          <strong>Microsoft Azure</strong>
+          <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer">
+            Microsoft Azure
+          </a>
         </div>
 
         <div class="info-divider"></div>
@@ -221,6 +231,61 @@
 
       </div>
 
+      }
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="experience-section" id="experience">
+
+    <div class="section-heading">
+      <span class="section-label">MY PROFESSIONAL JOURNEY</span>
+      <h2>Work <span>Experience.</span></h2>
+      <p>My professional experience and contributions.</p>
+    </div>
+
+    <div class="experience-list">
+
+      @for (experience of experiences; track experience.company) {
+      <div class="experience-item">
+
+        <div class="experience-marker">
+          <span></span>
+        </div>
+
+        <div class="experience-content">
+
+          <div class="experience-header">
+            <div>
+              <h3>{{ experience.role }}</h3>
+              <h4>{{ experience.company }}</h4>
+            </div>
+
+            <span class="experience-duration">
+              {{ experience.duration }}
+            </span>
+          </div>
+
+          <p class="experience-location">
+            {{ experience.location }}
+          </p>
+
+          <ul>
+            @for (point of experience.description; track point) {
+            <li>{{ point }}</li>
+            }
+          </ul>
+
+          <div class="experience-technologies">
+            @for (tech of experience.technologies; track tech) {
+            <span>{{ tech }}</span>
+            }
+          </div>
+
+        </div>
+      </div>
       }
 
     </div>
